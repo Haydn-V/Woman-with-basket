@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0 ">
+        <title>The Women with Baskets</title>
+        <style>
+            #container {
+                display: grid;
+                grid-template-columns: 29% 29% 29%;
+                gap: 0%;
+                grid-template-areas: 
+                "image4 image3 image1"
+                "image6 image2 image5"
+                "title title title"
+                "description description description"
+                "video video video";
+                max-width: 800px;
+                margin: 0 auto;
+               
+            }
+
+            #image1{
+                grid-area: image1;
+            }
+            #image2{
+                grid-area: image2;
+            }
+            #image3{
+                grid-area: image3;
+            }
+            #image4{
+                grid-area: image4;
+            }
+            #image5{
+                grid-area: image5;
+            }
+            #image6{
+             grid-area: image6;
+            }
+
+            #container img {
+                width: 100%;
+                height: auto;
+            }
+
+            #title {
+                
+                grid-area: title;
+                text-align: center;
+            }
+
+            #description {
+                border-style: dashed;
+                border-color: lightcoral;
+                text-align: center;
+                font-size: 20px;
+                grid-area: description;
+            }
+            #video {
+                max-width: 100%;
+                height: auto;
+                grid-area: video;
+                align-self: center;
+                margin: 20px auto;
+            }
+
+            @media screen and (max-width: 720px) {
+                #container {
+                    display: grid;
+                    grid-template-columns: 29% 29% 29%;
+                    gap: 0%;
+                    grid-template-areas: 
+                    "image4 image3"
+                    "image1 image6"
+                    "image2 image5"
+                    "title title"
+                    "description description"
+                    "video video";
+                }               
+            }
+        </style>
+    </head>
+    <body style="background-color: azure;">
+        <div id="container">
+            <img id ="image1" src="1.jpg" alt="Woman with Baskets" >
+            <img id ="image2" src="2.jpg" alt="Woman with Baskets" >
+            <img id ="image3" src="3.jpg" alt="Woman with Baskets" >
+            <img id ="image4" src="4.jpg" alt="Woman with Baskets" >
+            <img id ="image5" src="5.jpg" alt="Woman with Baskets" >
+            <img id ="image6" src="6.jpg" alt="Woman with Baskets" >
+            <footer id="title">The Women with Baskets by Aninta Magsaysay-Ho</footer>
+            <p id="description">Anita Magsaysay-Ho was a pioneering artist and one of the first modernists in the Philippines. She studied at the Faculty of Fine Arts of the University of the Philippines under Fernando Amorsolo and Fabian de la Rosa, two classical painters who influenced her first works.</p>
+            <video controls id="video" poster="Screenshot 2026-02-28 132800.png">
+                <source src="Anita.mp4" type="video/mp4">
+            </video>
+        </div>
+       
+           
+    </body>
+</html>
+
+
+<!--VARGAS BT604E-->
